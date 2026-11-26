@@ -1,0 +1,2022 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* MENU */
+header {
+    width: 100%;
+    min-height: 85px;
+    background: #050505;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 6%;
+    border-bottom: 1px solid #333;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    display: block;
+    font-size: 9px;
+    color: #aaa;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #999;
+}
+
+/* BANNER PRINCIPAL */
+.banner {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, #050505 15%, rgba(0,0,0,.85) 45%, rgba(0,0,0,.2)),
+        url("https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1600")
+        center/cover no-repeat;
+}
+
+.banner-texto {
+    max-width: 650px;
+}
+
+.banner-texto > p {
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.banner h1 {
+    font-size: clamp(45px, 7vw, 85px);
+    line-height: 0.95;
+    margin: 20px 0;
+    font-weight: 900;
+}
+
+.banner h3 {
+    color: #ccc;
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.banner a {
+    display: inline-block;
+    color: black;
+    background: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.banner a:hover {
+    background: #aaa;
+    transform: translateY(-3px);
+}
+
+/* HISTÓRIA */
+.historia {
+    background: #111;
+    border-top: 1px solid #333;
+}
+
+.historia p {
+    color: #bbb;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 850px;
+    margin-bottom: 15px;
+}
+
+/* TÍTULOS */
+.titulos {
+    background: #f1f1f1;
+    color: #111;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.cards article {
+    background: white;
+    padding: 35px 20px;
+    text-align: center;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+.cards article:hover {
+    background: #111;
+    color: white;
+    transform: translateY(-7px);
+}
+
+.cards h3 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.cards p {
+    font-size: 13px;
+}
+
+/* ELENCO */
+.elenco {
+    text-align: center;
+}
+
+.elenco > p {
+    color: #aaa;
+    margin-bottom: 35px;
+}
+
+.jogadores {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.jogador {
+    background: #151515;
+    border: 1px solid #333;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.jogador:hover {
+    transform: translateY(-8px);
+    border-color: white;
+}
+
+.jogador img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    filter: grayscale(100%);
+    background: #222;
+}
+
+.jogador h3 {
+    margin: 18px 5px 8px;
+    font-size: 19px;
+}
+
+.jogador p {
+    color: #aaa;
+    font-size: 13px;
+    padding-bottom: 20px;
+}
+
+/* ÍDOLOS */
+.idolos {
+    background: #eee;
+    color: #111;
+    text-align: center;
+}
+
+.idolos > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.lista-idolos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.lista-idolos span {
+    padding: 15px 22px;
+    background: white;
+    border: 1px solid #ddd;
+    font-weight: bold;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.lista-idolos span:hover {
+    background: #111;
+    color: white;
+}
+
+/* ARENA */
+.arena {
+    text-align: center;
+    background:
+        linear-gradient(rgba(0,0,0,.85), rgba(0,0,0,.85)),
+        url("https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?w=1400")
+        center/cover;
+}
+
+.arena p {
+    color: #ccc;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.9;
+}
+
+/* RODAPÉ */
+footer {
+    background: #030303;
+    border-top: 1px solid #333;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    font-size: 30px;
+}
+
+footer p {
+    color: #888;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 900px) {
+    nav {
+        gap: 12px;
+    }
+
+    .cards,
+    .jogadores {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .banner {
+        min-height: 480px;
+    }
+
+    .cards,
+    .jogadores {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    .jogador img {
+        height: 180px;
+    }
+}
+
+section {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+section.visivel {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* IDENTIDADE CORINTHIANA */
+.identidade {
+    background: #f0f0f0;
+    color: #111;
+    text-align: center;
+}
+
+.subtitulo {
+    color: #777;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 14px;
+}
+
+.identidade-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 35px;
+    text-align: left;
+}
+
+.info-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+    transition: .3s;
+}
+
+.info-card:hover {
+    background: #111;
+    color: white;
+    transform: translateY(-6px);
+}
+
+.numero {
+    font-size: 13px;
+    color: #888;
+    font-weight: bold;
+}
+
+.info-card h3 {
+    margin: 22px 0 12px;
+    font-size: 19px;
+}
+
+.info-card p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.info-card:hover p {
+    color: #ccc;
+}
+
+/* MOMENTOS HISTÓRICOS */
+.momentos {
+    background: #101010;
+    color: white;
+    padding: 75px 8%;
+}
+
+.momentos h2 {
+    margin-bottom: 35px;
+}
+
+.momento {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 25px;
+    padding: 25px 0;
+    border-top: 1px solid #333;
+}
+
+.ano {
+    font-size: 28px;
+    font-weight: bold;
+    color: #aaa;
+}
+
+.momento h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.momento p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 800px;
+}
+
+/* FUTEBOL FEMININO */
+.feminino {
+    background: #e9e9e9;
+    color: #111;
+}
+
+.feminino-conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.feminino-foto img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+.feminino-texto h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.feminino-texto p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+}
+
+/* MEMORIAL */
+.memorial {
+    background: #080808;
+    color: white;
+    text-align: center;
+}
+
+.memorial p:not(.subtitulo) {
+    max-width: 750px;
+    margin: 15px auto;
+    color: #aaa;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.memorial a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 23px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.memorial a:hover {
+    background: #aaa;
+}
+
+/* AJUSTES PARA CELULAR */
+@media (max-width: 800px) {
+    .identidade-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .feminino-conteudo {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .identidade-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .momento {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .feminino-foto img {
+        height: 230px;
+    }
+}
+
+.momentos {
+    padding: 60px 8%;
+    background: #111;
+    color: white;
+}
+
+.momentos h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.momento {
+    background: #222;
+    padding: 25px;
+    margin-bottom: 18px;
+    border-left: 4px solid white;
+    border-radius: 8px;
+}
+
+.momento h3 {
+    margin-bottom: 10px;
+}
+
+.momento p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+/* ÁREA EXPLORAR */
+.explorar {
+    padding: 85px 8%;
+    background: #111;
+    color: white;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.titulo-secao span,
+.curiosidades > span,
+.quiz > span {
+    color: #aaa;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.titulo-secao h2,
+.curiosidades h2,
+.quiz h2 {
+    font-size: 35px;
+    margin: 12px 0;
+}
+
+.titulo-secao p,
+.explorar-card p {
+    color: #aaa;
+    line-height: 1.7;
+}
+
+.explorar-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.explorar-card {
+    background: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 30px;
+    transition: .3s;
+}
+
+.explorar-card:hover {
+    transform: translateY(-7px);
+    border-color: #aaa;
+    background: #252525;
+}
+
+.numero-card {
+    color: #777;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.explorar-card h3 {
+    font-size: 22px;
+    margin: 20px 0 12px;
+}
+
+.saiba-mais {
+    margin-top: 20px;
+    padding: 12px 17px;
+    background: white;
+    color: #111;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.saiba-mais:hover {
+    background: #bbb;
+    transform: translateX(4px);
+}
+
+/* CURIOSIDADES */
+.curiosidades {
+    padding: 75px 8%;
+    background: #f2f2f2;
+    color: #111;
+    text-align: center;
+}
+
+.curiosidade-lista {
+    max-width: 850px;
+    margin: 30px auto 0;
+    display: grid;
+    gap: 15px;
+    text-align: left;
+}
+
+.curiosidade-lista div {
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    border-left: 4px solid #111;
+}
+
+/* QUIZ */
+.quiz {
+    padding: 80px 8%;
+    background: #191919;
+    color: white;
+    text-align: center;
+}
+
+.quiz-opcoes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.resposta {
+    padding: 15px 30px;
+    background: #292929;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.resposta:hover {
+    background: white;
+    color: black;
+}
+
+#resultado-quiz {
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+/* MODAL DE INFORMAÇÕES */
+.modal-info {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0,0,0,.85);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-info.aberto {
+    display: flex;
+}
+
+.modal-conteudo {
+    position: relative;
+    max-width: 550px;
+    width: 100%;
+    background: #f5f5f5;
+    color: #111;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.modal-conteudo > span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #666;
+}
+
+.modal-conteudo h2 {
+    margin: 20px 0;
+}
+
+.modal-conteudo p {
+    line-height: 1.8;
+}
+
+.fechar-modal {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.botao-fechar {
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #111;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 900px) {
+    .explorar-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .explorar-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-secao h2,
+    .curiosidades h2,
+    .quiz h2 {
+        font-size: 27px;
+    }
+
+    .modal-conteudo {
+        padding: 30px 22px;
+    }
+}
+
+/* GALERIA DE TÍTULOS */
+.galeria-titulos {
+    padding: 85px 8%;
+    background: #f1f1f1;
+    color: #111;
+}
+
+.titulos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    margin-top: 45px;
+}
+
+.titulo-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.titulo-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,.15);
+}
+
+.titulo-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.titulo-info {
+    padding: 27px;
+}
+
+.titulo-info span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #777;
+    font-weight: bold;
+}
+
+.titulo-info h3 {
+    font-size: 25px;
+    margin: 14px 0;
+}
+
+.titulo-info p {
+    line-height: 1.8;
+    color: #555;
+    font-size: 14px;
+}
+
+.titulo-info strong {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 15px;
+    background: #111;
+    color: white;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 700px) {
+    .titulos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-card img {
+        height: 220px;
+    }
+}
+
+/* BOTÃO DA HISTÓRIA */
+.botao-historia {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 17px;
+    background: white;
+    color: #111;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.botao-historia:hover {
+    background: #ccc;
+    transform: translateX(4px);
+}
+
+/* HISTÓRIA COMPLETA */
+.historia-completa {
+    padding: 85px 8%;
+    background: #f1f1f1;
+    color: #111;
+}
+
+.historia-cabecalho {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.historia-cabecalho span {
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #777;
+}
+
+.historia-cabecalho h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.historia-cabecalho p {
+    color: #666;
+}
+
+.historia-linha {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+.historia-item {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.historia-item:hover {
+    transform: translateY(-5px);
+}
+
+.historia-item img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.historia-texto {
+    padding: 28px;
+}
+
+.historia-texto span {
+    font-size: 11px;
+    color: #777;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.historia-texto h3 {
+    font-size: 23px;
+    margin: 15px 0;
+}
+
+.historia-texto p {
+    color: #555;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.historia-destaque {
+    margin-top: 30px;
+    padding: 35px;
+    background: #171717;
+    color: white;
+    border-radius: 10px;
+}
+
+.historia-destaque span {
+    color: #aaa;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.historia-destaque h3 {
+    font-size: 27px;
+    margin: 15px 0;
+}
+
+.historia-destaque p {
+    line-height: 1.8;
+    color: #ccc;
+}
+
+.historia-destaque a {
+    display: inline-block;
+    margin-top: 20px;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .historia-linha {
+        grid-template-columns: 1fr;
+    }
+
+    .historia-cabecalho h2 {
+        font-size: 27px;
+    }
+}
+
+/* GALERIA DE ÍDOLOS */
+.galeria-idolos {
+    padding: 85px 8%;
+    background: #111;
+    color: white;
+}
+
+.idolos-cabecalho {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.idolos-cabecalho span {
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.idolos-cabecalho h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.idolos-cabecalho p {
+    color: #aaa;
+    line-height: 1.7;
+}
+
+.idolos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.idolo-card {
+    background: #202020;
+    border: 1px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.idolo-card:hover {
+    transform: translateY(-6px);
+    border-color: #aaa;
+}
+
+.idolo-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    background: #292929;
+}
+
+.idolo-conteudo {
+    padding: 24px;
+}
+
+.idolo-conteudo > span {
+    color: #aaa;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.idolo-conteudo h3 {
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.idolo-conteudo > p,
+.idolo-conteudo details p {
+    color: #ccc;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.idolo-conteudo details {
+    margin-top: 20px;
+    border-top: 1px solid #444;
+    padding-top: 16px;
+}
+
+.idolo-conteudo summary {
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.idolo-conteudo details p {
+    margin-top: 15px;
+}
+
+@media (max-width: 900px) {
+    .idolos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .idolos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .idolos-cabecalho h2 {
+        font-size: 29px;
+    }
+}
+
+/* BOTÃO DA FIEL */
+.link-fiel {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 17px;
+    background: white;
+    color: #111;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.link-fiel:hover {
+    background: #ccc;
+    transform: translateX(4px);
+}
+
+/* SEÇÃO FIEL TORCIDA */
+.historia-fiel {
+    padding: 85px 8%;
+    background: #111;
+    color: white;
+}
+
+.fiel-cabecalho {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.fiel-cabecalho span {
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.fiel-cabecalho h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.fiel-cabecalho p {
+    color: #bbb;
+    line-height: 1.8;
+}
+
+.fiel-destaque {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    background: #202020;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 65px;
+}
+
+.fiel-destaque img {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    object-fit: cover;
+}
+
+.fiel-texto {
+    padding: 35px;
+}
+
+.fiel-texto span,
+.fiel-card span {
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.fiel-texto h3 {
+    font-size: 29px;
+    margin: 15px 0;
+}
+
+.fiel-texto p,
+.fiel-card p {
+    color: #ccc;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.fiel-texto a {
+    display: inline-block;
+    margin-top: 20px;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.fiel-subtitulo {
+    text-align: center;
+    font-size: 29px;
+    margin-bottom: 30px;
+}
+
+.fiel-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.fiel-card {
+    background: #202020;
+    border: 1px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.fiel-card:hover {
+    transform: translateY(-6px);
+    border-color: #aaa;
+}
+
+.fiel-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.fiel-card div {
+    padding: 23px;
+}
+
+.fiel-card h3 {
+    margin: 12px 0;
+    font-size: 21px;
+}
+
+.frase-fiel {
+    margin-top: 60px;
+    padding: 45px 20px;
+    text-align: center;
+    background: #222;
+    border-radius: 10px;
+}
+
+.frase-fiel h2 {
+    font-size: 32px;
+}
+
+.frase-fiel p {
+    color: #aaa;
+    margin-top: 12px;
+}
+
+@media (max-width: 800px) {
+    .fiel-destaque {
+        grid-template-columns: 1fr;
+    }
+
+    .fiel-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fiel-destaque img {
+        min-height: 230px;
+    }
+}
+
+.botao-brabas {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 18px;
+    background: white;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.botao-brabas:hover {
+    background: #ccc;
+    transform: translateY(-3px);
+}
+
+.brabas {
+    padding: 85px 8%;
+    background: #111;
+    color: white;
+}
+
+.brabas-topo {
+    text-align: center;
+    max-width: 750px;
+    margin: auto auto 55px;
+}
+
+.brabas-topo span,
+.brabas-info span,
+.trofeu-texto span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #aaa;
+}
+
+.brabas-topo h2 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.brabas-topo p {
+    color: #bbb;
+    line-height: 1.8;
+}
+
+.brabas-destaque {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    background: #222;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 65px;
+}
+
+.brabas-destaque img {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    object-fit: cover;
+}
+
+.brabas-info {
+    padding: 35px;
+}
+
+.brabas-info h3 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.brabas-info p {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.brabas-titulo {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 29px;
+}
+
+.brabas-trofeus {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.trofeu-card {
+    background: #222;
+    border: 1px solid #383838;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.trofeu-card:hover {
+    transform: translateY(-7px);
+    border-color: #aaa;
+}
+
+.trofeu-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.trofeu-texto {
+    padding: 22px;
+}
+
+.trofeu-texto h3 {
+    margin: 12px 0;
+}
+
+.trofeu-texto p {
+    color: #bbb;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.brabas-linha {
+    margin-top: 75px;
+}
+
+.brabas-linha h2 {
+    margin-bottom: 30px;
+}
+
+.brabas-ano {
+    display: flex;
+    gap: 30px;
+    padding: 22px;
+    border-left: 3px solid white;
+    border-bottom: 1px solid #333;
+}
+
+.brabas-ano strong {
+    font-size: 20px;
+    min-width: 65px;
+}
+
+.brabas-ano p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.brabas-final {
+    margin-top: 65px;
+    padding: 45px 20px;
+    background: #222;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.brabas-final h2 {
+    font-size: 28px;
+}
+
+.brabas-final p {
+    color: #bbb;
+    margin-top: 12px;
+}
+
+@media (max-width: 800px) {
+    .brabas-destaque {
+        grid-template-columns: 1fr;
+    }
+
+    .brabas-trofeus {
+        grid-template-columns: 1fr;
+    }
+
+    .brabas-destaque img {
+        min-height: 230px;
+    }
+
+    .brabas-topo h2 {
+        font-size: 36px;
+    }
+}
+
+.botao-arena {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 18px;
+    background: white;
+    color: #111;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.botao-arena:hover {
+    background: #ccc;
+    transform: translateY(-3px);
+}
+
+.pagina-arena {
+    padding: 85px 8%;
+    background: #111;
+    color: white;
+}
+
+.arena-topo {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.arena-topo span,
+.arena-apresentacao span {
+    color: #aaa;
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.arena-topo h2 {
+    font-size: 43px;
+    margin: 15px 0;
+}
+
+.arena-topo p {
+    color: #bbb;
+    line-height: 1.8;
+}
+
+.arena-capa {
+    width: 100%;
+    height: 430px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 45px;
+}
+
+.arena-capa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.arena-apresentacao {
+    padding: 35px;
+    background: #222;
+    border-radius: 10px;
+    margin-bottom: 65px;
+}
+
+.arena-apresentacao h3 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.arena-apresentacao p {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.arena-titulo {
+    text-align: center;
+    font-size: 28px;
+    margin: 55px 0 30px;
+}
+
+.arena-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.arena-card {
+    background: #222;
+    border: 1px solid #383838;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.arena-card:hover {
+    transform: translateY(-6px);
+    border-color: #aaa;
+}
+
+.arena-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.arena-card div {
+    padding: 22px;
+}
+
+.arena-card p {
+    color: #bbb;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.arena-historia {
+    max-width: 850px;
+    margin: auto;
+}
+
+.arena-evento {
+    display: flex;
+    gap: 30px;
+    padding: 25px;
+    border-left: 3px solid white;
+    border-bottom: 1px solid #333;
+}
+
+.arena-evento strong {
+    font-size: 23px;
+    min-width: 65px;
+}
+
+.arena-evento p {
+    color: #bbb;
+    line-height: 1.7;
+    margin-top: 8px;
+}
+
+.arena-final {
+    margin-top: 65px;
+    padding: 45px 20px;
+    text-align: center;
+    background: #222;
+    border-radius: 10px;
+}
+
+.arena-final p {
+    color: #bbb;
+    margin-top: 12px;
+}
+
+@media (max-width: 800px) {
+    .arena-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .arena-capa {
+        height: 250px;
+    }
+
+    .arena-topo h2 {
+        font-size: 32px;
+    }
+}
+
+/* QUIZ DO CORINTHIANS */
+
+.quiz {
+    background: #101010;
+    color: white;
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.quiz-topo span {
+    color: #aaa;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.quiz-topo h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.quiz-topo p {
+    color: #bbb;
+    margin-bottom: 40px;
+}
+
+.quiz-container {
+    background: #f4f4f4;
+    color: #171717;
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.quiz-info {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.quiz-progresso {
+    height: 8px;
+    background: #ccc;
+    border-radius: 20px;
+    margin: 20px 0 30px;
+    overflow: hidden;
+}
+
+#barra-progresso {
+    width: 0%;
+    height: 100%;
+    background: #171717;
+    transition: .3s;
+}
+
+#pergunta {
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.alternativas {
+    display: grid;
+    gap: 12px;
+}
+
+.alternativa {
+    padding: 16px;
+    background: white;
+    border: 2px solid #ddd;
+    border-radius: 7px;
+    cursor: pointer;
+    text-align: left;
+    font-size: 15px;
+    transition: .2s;
+}
+
+.alternativa:hover:not(:disabled) {
+    border-color: #111;
+    transform: translateX(4px);
+}
+
+.alternativa:disabled {
+    cursor: default;
+    color: #222;
+}
+
+.alternativa.correta {
+    background: #d8f2dc;
+    border-color: #26833b;
+}
+
+.alternativa.errada {
+    background: #f7dddd;
+    border-color: #bd3333;
+}
+
+#mensagem-quiz {
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+#proxima-pergunta,
+.resultado-quiz button {
+    background: #111;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+#proxima-pergunta:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+}
+
+.resultado-quiz {
+    display: none;
+    text-align: center;
+    padding: 25px 0;
+}
+
+.resultado-quiz h2 {
+    font-size: 30px;
+}
+
+@media (max-width: 600px) {
+    .quiz {
+        padding: 60px 5%;
+    }
+
+    .quiz-container {
+        padding: 22px;
+    }
+
+    .quiz-topo h2 {
+        font-size: 28px;
+    }
+
+    #pergunta {
+        font-size: 19px;
+    }
+}
+
+/* CENTRAL DE JOGOS */
+.central-jogos {
+    background: #101010;
+    color: white;
+    padding: 85px 8%;
+}
+
+.jogos-topo {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.jogos-topo span {
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.jogos-topo h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.jogos-topo p,
+.jogo-secao > p {
+    color: #bbb;
+}
+
+.jogo-secao {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 30px;
+    background: #202020;
+    border: 1px solid #383838;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.jogo-secao h3 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.jogo-secao button {
+    border: 0;
+    border-radius: 6px;
+    background: white;
+    color: #111;
+    padding: 12px 18px;
+    margin: 8px 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.jogo-secao button:hover {
+    background: #ccc;
+    transform: translateY(-2px);
+}
+
+/* MEMÓRIA */
+.memoria-info,
+.penalti-info,
+.diferencas-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 25px 0;
+    color: #ddd;
+    font-weight: bold;
+}
+
+.memoria-tabuleiro {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    max-width: 520px;
+    margin: 20px auto;
+}
+
+.carta-memoria {
+    height: 95px;
+    background: #333 !important;
+    color: white !important;
+    border: 2px solid #555 !important;
+    border-radius: 9px !important;
+    font-size: 30px;
+    margin: 0 !important;
+}
+
+.carta-memoria.revelada,
+.carta-memoria.combinada {
+    background: white !important;
+    color: #111 !important;
+}
+
+.carta-memoria.combinada {
+    border-color: #aaa !important;
+}
+
+/* BATE-PÊNALTI */
+.campo-penalti {
+    max-width: 520px;
+    height: 230px;
+    margin: 25px auto;
+    background: repeating-linear-gradient(
+        0deg, #245c32, #245c32 45px, #286b38 45px, #286b38 90px
+    );
+    border: 4px solid white;
+    border-bottom: 0;
+    border-radius: 12px 12px 0 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.gol-penalti {
+    position: absolute;
+    width: 75%;
+    height: 145px;
+    top: 15px;
+    left: 12.5%;
+    border: 5px solid white;
+    border-bottom: 0;
+    border-radius: 8px 8px 0 0;
+}
+
+.rede-penalti {
+    font-size: 90px;
+    opacity: .3;
+}
+
+#goleiro-penalti {
+    position: absolute;
+    font-size: 43px;
+    left: 42%;
+    top: 65px;
+    transition: .3s;
+}
+
+#bola-penalti {
+    position: absolute;
+    font-size: 25px;
+    bottom: -20px;
+    left: 45%;
+    transition: .4s;
+}
+
+.penalti-botoes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+/* ENCONTRE AS DIFERENÇAS */
+.diferencas-paineis {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.cena-diferencas h4 {
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.cena-estadio {
+    background: #263e59;
+    border: 3px solid #aaa;
+    border-radius: 9px;
+    overflow: hidden;
+}
+
+.cena-ceu {
+    height: 65px;
+    padding: 12px;
+    background: #7ca8c9;
+    font-size: 25px;
+}
+
+.cena-arquibancada {
+    background: #555;
+    padding: 13px 3px;
+    font-size: 22px;
+}
+
+.cena-campo {
+    min-height: 150px;
+    background: repeating-linear-gradient(
+        90deg, #28683a, #28683a 40px, #337c45 40px, #337c45 80px
+    );
+    border-top: 3px solid white;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    place-items: center;
+    padding: 10px;
+}
+
+.cena-campo span,
+.alvo-diferenca {
+    font-size: 25px;
+}
+
+.alvo-diferenca {
+    background: transparent !important;
+    color: white !important;
+    border: 2px solid transparent !important;
+    padding: 7px !important;
+    margin: 0 !important;
+    border-radius: 50% !important;
+}
+
+.alvo-diferenca.encontrada {
+    background: #d8f2dc !important;
+    border-color: #26833b !important;
+}
+
+#memoria-mensagem,
+#penalti-mensagem,
+#diferencas-mensagem {
+    min-height: 25px;
+    color: white;
+    font-weight: bold;
+    margin: 18px 0;
+}
+
+@media(max-width: 600px) {
+    .central-jogos {
+        padding: 55px 5%;
+    }
+
+    .jogo-secao {
+        padding: 18px;
+    }
+
+    .memoria-tabuleiro {
+        gap: 7px;
+    }
+
+    .carta-memoria {
+        height: 72px;
+        font-size: 24px;
+    }
+
+    .diferencas-paineis {
+        grid-template-columns: 1fr;
+    }
+
+    .jogos-topo h2 {
+        font-size: 29px;
+    }
+}
